@@ -1,0 +1,9375 @@
+{
+  "weather.rain": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bva",
+        "volume": 0.05
+      },
+      {
+        "name": "oreville/sss/bvb",
+        "volume": 0.05
+      },
+      {
+        "name": "oreville/sss/bvc",
+        "volume": 0.05
+      },
+      {
+        "name": "oreville/sss/bvd",
+        "volume": 0.05
+      }
+    ],
+    "subtitle": "subtitles.weather.rain"
+  },
+  "weather.rain.above": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bva",
+        "volume": 0.05
+      },
+      {
+        "name": "oreville/sss/bvb",
+        "volume": 0.05
+      },
+      {
+        "name": "oreville/sss/bvc",
+        "volume": 0.05
+      },
+      {
+        "name": "oreville/sss/bvd",
+        "volume": 0.05
+      }
+    ],
+    "subtitle": "subtitles.weather.rain"
+  },
+  "block.beacon.activate": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/lk"
+    ],
+    "subtitle": "subtitles.block.beacon.activate"
+  },
+  "block.beacon.ambient": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/lp"
+    ],
+    "subtitle": "subtitles.block.beacon.ambient"
+  },
+  "block.beacon.deactivate": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/ll"
+    ],
+    "subtitle": "subtitles.block.beacon.deactivate"
+  },
+  "block.beacon.power_select": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/lm",
+      "oreville/sss/ln",
+      "oreville/sss/lo"
+    ],
+    "subtitle": "subtitles.block.beacon.power_select"
+  },
+  "block.bell.use": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/mr",
+        "pitch": 0.6
+      }
+    ],
+    "subtitle": "subtitles.block.bell.use"
+  },
+  "entity.arrow.hit": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bnj",
+      "oreville/sss/bnk",
+      "oreville/sss/bnl",
+      "oreville/sss/bnm"
+    ],
+    "subtitle": "subtitles.entity.arrow.hit"
+  },
+  "block.enchantment_table.use": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhl",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bhl",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bhl",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bhl",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bhl",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bhl",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bhl",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bhl",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bhm",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bhm",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bhm",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bhm",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bhm",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bhm",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bhm",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bhm",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bhn",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bhn",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bhn",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bhn",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bhn",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bhn",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bhn",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bhn",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bho",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bho",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bho",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bho",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bho",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bho",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bho",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bho",
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.block.enchanting_table.use"
+  },
+  "block.grindstone.use": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/yc"
+    ],
+    "subtitle": "subtitles.block.grindstone.use"
+  },
+  "item.bucket.empty": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bvg",
+        "volume": 0.8
+      },
+      {
+        "name": "oreville/sss/bvg",
+        "volume": 0.8,
+        "pitch": 1.057
+      },
+      {
+        "name": "oreville/sss/bvg",
+        "volume": 0.8,
+        "pitch": 1.114
+      },
+      {
+        "name": "oreville/sss/bvg",
+        "volume": 0.8,
+        "pitch": 1.171
+      },
+      {
+        "name": "oreville/sss/bvg",
+        "volume": 0.8,
+        "pitch": 1.229
+      },
+      {
+        "name": "oreville/sss/bvg",
+        "volume": 0.8,
+        "pitch": 1.286
+      },
+      {
+        "name": "oreville/sss/bvg",
+        "volume": 0.8,
+        "pitch": 1.343
+      },
+      {
+        "name": "oreville/sss/bvg",
+        "volume": 0.8,
+        "pitch": 1.4
+      },
+      {
+        "name": "oreville/sss/bvh",
+        "volume": 0.8
+      },
+      {
+        "name": "oreville/sss/bvh",
+        "volume": 0.8,
+        "pitch": 1.057
+      },
+      {
+        "name": "oreville/sss/bvh",
+        "volume": 0.8,
+        "pitch": 1.114
+      },
+      {
+        "name": "oreville/sss/bvh",
+        "volume": 0.8,
+        "pitch": 1.171
+      },
+      {
+        "name": "oreville/sss/bvh",
+        "volume": 0.8,
+        "pitch": 1.229
+      },
+      {
+        "name": "oreville/sss/bvh",
+        "volume": 0.8,
+        "pitch": 1.286
+      },
+      {
+        "name": "oreville/sss/bvh",
+        "volume": 0.8,
+        "pitch": 1.343
+      },
+      {
+        "name": "oreville/sss/bvh",
+        "volume": 0.8,
+        "pitch": 1.4
+      },
+      {
+        "name": "oreville/sss/bvi",
+        "volume": 0.8
+      },
+      {
+        "name": "oreville/sss/bvi",
+        "volume": 0.8,
+        "pitch": 1.057
+      },
+      {
+        "name": "oreville/sss/bvi",
+        "volume": 0.8,
+        "pitch": 1.114
+      },
+      {
+        "name": "oreville/sss/bvi",
+        "volume": 0.8,
+        "pitch": 1.171
+      },
+      {
+        "name": "oreville/sss/bvi",
+        "volume": 0.8,
+        "pitch": 1.229
+      },
+      {
+        "name": "oreville/sss/bvi",
+        "volume": 0.8,
+        "pitch": 1.286
+      },
+      {
+        "name": "oreville/sss/bvi",
+        "volume": 0.8,
+        "pitch": 1.343
+      },
+      {
+        "name": "oreville/sss/bvi",
+        "volume": 0.8,
+        "pitch": 1.4
+      }
+    ],
+    "subtitle": "subtitles.item.bucket.empty"
+  },
+  "item.bucket.fill": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bve",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/bve",
+        "volume": 0.6,
+        "pitch": 1.057
+      },
+      {
+        "name": "oreville/sss/bve",
+        "volume": 0.6,
+        "pitch": 1.114
+      },
+      {
+        "name": "oreville/sss/bve",
+        "volume": 0.6,
+        "pitch": 1.171
+      },
+      {
+        "name": "oreville/sss/bve",
+        "volume": 0.6,
+        "pitch": 1.229
+      },
+      {
+        "name": "oreville/sss/bve",
+        "volume": 0.6,
+        "pitch": 1.286
+      },
+      {
+        "name": "oreville/sss/bve",
+        "volume": 0.6,
+        "pitch": 1.343
+      },
+      {
+        "name": "oreville/sss/bve",
+        "volume": 0.6,
+        "pitch": 1.4
+      },
+      {
+        "name": "oreville/sss/bvf",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/bvf",
+        "volume": 0.6,
+        "pitch": 1.057
+      },
+      {
+        "name": "oreville/sss/bvf",
+        "volume": 0.6,
+        "pitch": 1.114
+      },
+      {
+        "name": "oreville/sss/bvf",
+        "volume": 0.6,
+        "pitch": 1.171
+      },
+      {
+        "name": "oreville/sss/bvf",
+        "volume": 0.6,
+        "pitch": 1.229
+      },
+      {
+        "name": "oreville/sss/bvf",
+        "volume": 0.6,
+        "pitch": 1.286
+      },
+      {
+        "name": "oreville/sss/bvf",
+        "volume": 0.6,
+        "pitch": 1.343
+      },
+      {
+        "name": "oreville/sss/bvf",
+        "volume": 0.6,
+        "pitch": 1.4
+      }
+    ],
+    "subtitle": "subtitles.item.bucket.fill"
+  },
+  "block.metal_pressure_plate.click_off": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/zi"
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.metal_pressure_plate.click_on": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/zh"
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.iron_door.close": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/zf"
+    ],
+    "subtitle": "subtitles.block.door.toggle"
+  },
+  "block.iron_trapdoor.close": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/zj"
+    ],
+    "subtitle": "subtitles.block.trapdoor.close"
+  },
+  "block.iron_door.open": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/zg"
+    ],
+    "subtitle": "subtitles.block.door.toggle"
+  },
+  "block.iron_trapdoor.open": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/zk"
+    ],
+    "subtitle": "subtitles.block.trapdoor.open"
+  },
+  "item.crossbow.loading_end": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bnw",
+        "volume": 0.7
+      },
+      {
+        "name": "oreville/sss/bnx",
+        "volume": 0.7
+      },
+      {
+        "name": "oreville/sss/bny",
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.item.crossbow.load"
+  },
+  "item.crossbow.loading_middle": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bnz",
+        "volume": 0.35
+      },
+      {
+        "name": "oreville/sss/boa",
+        "volume": 0.35
+      },
+      {
+        "name": "oreville/sss/bob",
+        "volume": 0.35
+      }
+    ],
+    "subtitle": "subtitles.item.crossbow.charge"
+  },
+  "item.crossbow.loading_start": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/boc",
+        "volume": 0.1
+      },
+      {
+        "name": "oreville/sss/bod",
+        "volume": 0.1
+      },
+      {
+        "name": "oreville/sss/boe",
+        "volume": 0.1
+      }
+    ],
+    "subtitle": "subtitles.item.crossbow.charge"
+  },
+  "item.crossbow.shoot": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bof",
+      "oreville/sss/bog",
+      "oreville/sss/boh"
+    ],
+    "subtitle": "subtitles.item.crossbow.shoot"
+  },
+  "item.elytra.flying": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bhk"
+    ],
+    "subtitle": "subtitles.item.elytra.flying"
+  },
+  "entity.player.teleport": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bj",
+      "oreville/sss/bk",
+      "oreville/sss/bl",
+      "oreville/sss/bm"
+    ],
+    "subtitle": "subtitles.entity.player.teleport"
+  },
+  "entity.firework_rocket.blast": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bil",
+      "oreville/sss/bim",
+      "oreville/sss/bin",
+      "oreville/sss/bio"
+    ],
+    "subtitle": "subtitles.entity.firework_rocket.blast"
+  },
+  "entity.firework_rocket.blast_far": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bil",
+      "oreville/sss/bim",
+      "oreville/sss/bin",
+      "oreville/sss/bio"
+    ],
+    "subtitle": "subtitles.entity.firework_rocket.blast"
+  },
+  "entity.firework_rocket.large_blast": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bil",
+      "oreville/sss/bim",
+      "oreville/sss/bin",
+      "oreville/sss/bio"
+    ],
+    "subtitle": "subtitles.entity.firework_rocket.blast"
+  },
+  "entity.firework_rocket.large_blast_far": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bil",
+      "oreville/sss/bim",
+      "oreville/sss/bin",
+      "oreville/sss/bio"
+    ],
+    "subtitle": "subtitles.entity.firework_rocket.blast"
+  },
+  "entity.firework_rocket.launch": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bip",
+      "oreville/sss/biq",
+      "oreville/sss/bir",
+      "oreville/sss/bis"
+    ],
+    "subtitle": "subtitles.entity.firework_rocket.launch"
+  },
+  "item.trident.hit_ground": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bov",
+        "volume": 0.9
+      },
+      {
+        "name": "oreville/sss/bow",
+        "volume": 0.9
+      },
+      {
+        "name": "oreville/sss/box",
+        "volume": 0.9
+      },
+      {
+        "name": "oreville/sss/boy",
+        "volume": 0.9
+      }
+    ],
+    "subtitle": "subtitles.item.trident.hit_ground"
+  },
+  "entity.armor_stand.break": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/a",
+      "oreville/sss/b",
+      "oreville/sss/c",
+      "oreville/sss/d"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "entity.armor_stand.hit": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/e",
+      "oreville/sss/f",
+      "oreville/sss/g",
+      "oreville/sss/h"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "entity.armor_stand.fall": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/i",
+      "oreville/sss/j",
+      "oreville/sss/k",
+      "oreville/sss/l",
+      "oreville/sss/m"
+    ],
+    "subtitle": "subtitles.entity.armor_stand.fall"
+  },
+  "entity.armor_stand.place": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/i",
+      "oreville/sss/j",
+      "oreville/sss/k",
+      "oreville/sss/l",
+      "oreville/sss/m"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "entity.chicken.hurt": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/ds",
+      "oreville/sss/dt",
+      "oreville/sss/du"
+    ],
+    "subtitle": "subtitles.entity.chicken.hurt"
+  },
+  "entity.chicken.egg": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/dv",
+      "oreville/sss/dw",
+      "oreville/sss/dx"
+    ],
+    "subtitle": "subtitles.block.sniffer_egg.plop"
+  },
+  "entity.chicken.ambient": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/dn",
+      "oreville/sss/do",
+      "oreville/sss/dp"
+    ],
+    "subtitle": "subtitles.entity.chicken.ambient"
+  },
+  "entity.cow.hurt": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/eb",
+      "oreville/sss/ec",
+      "oreville/sss/ed"
+    ],
+    "subtitle": "subtitles.entity.cow.hurt"
+  },
+  "entity.cow.ambient": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/dy",
+      "oreville/sss/dz",
+      "oreville/sss/ea"
+    ],
+    "subtitle": "subtitles.entity.cow.ambient"
+  },
+  "entity.enderman.teleport": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bj",
+        "pitch": 0.7
+      },
+      {
+        "name": "oreville/sss/bk",
+        "pitch": 0.7
+      },
+      {
+        "name": "oreville/sss/bl",
+        "pitch": 0.7
+      },
+      {
+        "name": "oreville/sss/bm",
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.entity.enderman.teleport"
+  },
+  "entity.horse.saddle": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/gu",
+      "oreville/sss/gv"
+    ],
+    "subtitle": "subtitles.entity.pig.saddle"
+  },
+  "entity.horse.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/es",
+        "volume": 0.5
+      },
+      {
+        "name": "oreville/sss/et",
+        "volume": 0.5
+      },
+      {
+        "name": "oreville/sss/eu",
+        "volume": 0.5
+      },
+      {
+        "name": "oreville/sss/ev",
+        "volume": 0.5
+      },
+      {
+        "name": "oreville/sss/ew",
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.horse.step_wood": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/ex",
+      "oreville/sss/ey",
+      "oreville/sss/ez",
+      "oreville/sss/fa",
+      "oreville/sss/fb"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.pig.death": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/gm",
+      "oreville/sss/gn"
+    ],
+    "subtitle": "subtitles.entity.pig.death"
+  },
+  "entity.pig.ambient": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/gh",
+      "oreville/sss/gi",
+      "oreville/sss/gj"
+    ],
+    "subtitle": "subtitles.entity.pig.ambient"
+  },
+  "entity.sheep.ambient": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/he",
+      "oreville/sss/hf",
+      "oreville/sss/hg",
+      "oreville/sss/hh",
+      "oreville/sss/hi",
+      "oreville/sss/hj"
+    ],
+    "subtitle": "subtitles.entity.sheep.ambient"
+  },
+  "entity.skeleton.death": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/ci",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ci",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/ci",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/ci",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/ci",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/ci",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/ci",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/ci",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/cj",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/cj",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/cj",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/cj",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/cj",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/cj",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/cj",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/cj",
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.entity.skeleton.death"
+  },
+  "entity.skeleton.hurt": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/ck",
+        "volume": 0.7
+      },
+      {
+        "name": "oreville/sss/cl",
+        "volume": 0.7
+      },
+      {
+        "name": "oreville/sss/cm",
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.entity.skeleton.hurt"
+  },
+  "entity.skeleton.ambient": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/cf",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/cf",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/cf",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/cf",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/cf",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/cf",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/cf",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/cf",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/cg",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/cg",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/cg",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/cg",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/cg",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/cg",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/cg",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/cg",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/ch",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ch",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/ch",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/ch",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/ch",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/ch",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/ch",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/ch",
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.entity.skeleton.ambient"
+  },
+  "entity.zombie.death": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/cw",
+      "oreville/sss/cx"
+    ],
+    "subtitle": "subtitles.entity.zombie.death"
+  },
+  "entity.zombie.hurt": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/cy",
+      "oreville/sss/cz",
+      "oreville/sss/da"
+    ],
+    "subtitle": "subtitles.entity.zombie.hurt"
+  },
+  "entity.zombie.ambient": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/ct",
+      "oreville/sss/cu",
+      "oreville/sss/cv"
+    ],
+    "subtitle": "subtitles.entity.zombie.ambient"
+  },
+  "block.portal.ambient": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bud",
+      "oreville/sss/bue"
+    ],
+    "subtitle": "subtitles.block.portal.travel"
+  },
+  "block.portal.travel": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/buf",
+      "oreville/sss/bug"
+    ],
+    "subtitle": "subtitles.block.portal.travel"
+  },
+  "block.anvil.destroy": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/lq",
+      "oreville/sss/lr",
+      "oreville/sss/ls"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.anvil.land": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/lt"
+    ],
+    "subtitle": "subtitles.block.anvil.land"
+  },
+  "block.anvil.use": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/lu"
+    ],
+    "subtitle": "subtitles.block.anvil.use"
+  },
+  "entity.arrow.hit_player": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bnj",
+      "oreville/sss/bnk",
+      "oreville/sss/bnl",
+      "oreville/sss/bnm"
+    ],
+    "subtitle": "subtitles.entity.arrow.hit"
+  },
+  "block.chest.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/mt",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mt",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/mt",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/mt",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/mt",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/mt",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/mt",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/mt",
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.block.chest.close"
+  },
+  "block.chest.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/mu",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mu",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/mu",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/mu",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/mu",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/mu",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/mu",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/mu",
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.block.chest.open"
+  },
+  "entity.generic.drink": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/btr",
+      "oreville/sss/bts",
+      "oreville/sss/btt",
+      "oreville/sss/btu"
+    ],
+    "subtitle": "subtitles.entity.generic.drink"
+  },
+  "entity.generic.eat": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/btv",
+      "oreville/sss/btw",
+      "oreville/sss/btx",
+      "oreville/sss/bty",
+      "oreville/sss/btz"
+    ],
+    "subtitle": "subtitles.entity.generic.eat"
+  },
+  "entity.generic.explode": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/buh",
+        "pitch": 0.8
+      },
+      {
+        "name": "oreville/sss/buh",
+        "pitch": 0.886
+      },
+      {
+        "name": "oreville/sss/buh",
+        "pitch": 0.971
+      },
+      {
+        "name": "oreville/sss/buh",
+        "pitch": 1.057
+      },
+      {
+        "name": "oreville/sss/buh",
+        "pitch": 1.143
+      },
+      {
+        "name": "oreville/sss/buh",
+        "pitch": 1.229
+      },
+      {
+        "name": "oreville/sss/buh",
+        "pitch": 1.314
+      },
+      {
+        "name": "oreville/sss/buh",
+        "pitch": 1.4
+      },
+      {
+        "name": "oreville/sss/bui",
+        "pitch": 0.8
+      },
+      {
+        "name": "oreville/sss/bui",
+        "pitch": 0.886
+      },
+      {
+        "name": "oreville/sss/bui",
+        "pitch": 0.971
+      },
+      {
+        "name": "oreville/sss/bui",
+        "pitch": 1.057
+      },
+      {
+        "name": "oreville/sss/bui",
+        "pitch": 1.143
+      },
+      {
+        "name": "oreville/sss/bui",
+        "pitch": 1.229
+      },
+      {
+        "name": "oreville/sss/bui",
+        "pitch": 1.314
+      },
+      {
+        "name": "oreville/sss/bui",
+        "pitch": 1.4
+      },
+      {
+        "name": "oreville/sss/buj",
+        "pitch": 0.8
+      },
+      {
+        "name": "oreville/sss/buj",
+        "pitch": 0.886
+      },
+      {
+        "name": "oreville/sss/buj",
+        "pitch": 0.971
+      },
+      {
+        "name": "oreville/sss/buj",
+        "pitch": 1.057
+      },
+      {
+        "name": "oreville/sss/buj",
+        "pitch": 1.143
+      },
+      {
+        "name": "oreville/sss/buj",
+        "pitch": 1.229
+      },
+      {
+        "name": "oreville/sss/buj",
+        "pitch": 1.314
+      },
+      {
+        "name": "oreville/sss/buj",
+        "pitch": 1.4
+      },
+      {
+        "name": "oreville/sss/buk",
+        "pitch": 0.8
+      },
+      {
+        "name": "oreville/sss/buk",
+        "pitch": 0.886
+      },
+      {
+        "name": "oreville/sss/buk",
+        "pitch": 0.971
+      },
+      {
+        "name": "oreville/sss/buk",
+        "pitch": 1.057
+      },
+      {
+        "name": "oreville/sss/buk",
+        "pitch": 1.143
+      },
+      {
+        "name": "oreville/sss/buk",
+        "pitch": 1.229
+      },
+      {
+        "name": "oreville/sss/buk",
+        "pitch": 1.314
+      },
+      {
+        "name": "oreville/sss/buk",
+        "pitch": 1.4
+      }
+    ],
+    "subtitle": "subtitles.entity.generic.explode"
+  },
+  "entity.tnt.primed": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bul",
+        "pitch": 0.8
+      },
+      {
+        "name": "oreville/sss/bul",
+        "pitch": 0.857
+      },
+      {
+        "name": "oreville/sss/bul",
+        "pitch": 0.914
+      },
+      {
+        "name": "oreville/sss/bul",
+        "pitch": 0.971
+      },
+      {
+        "name": "oreville/sss/bul",
+        "pitch": 1.029
+      },
+      {
+        "name": "oreville/sss/bul",
+        "pitch": 1.086
+      },
+      {
+        "name": "oreville/sss/bul",
+        "pitch": 1.143
+      },
+      {
+        "name": "oreville/sss/bul",
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bun",
+        "pitch": 0.8
+      },
+      {
+        "name": "oreville/sss/bun",
+        "pitch": 0.857
+      },
+      {
+        "name": "oreville/sss/bun",
+        "pitch": 0.914
+      },
+      {
+        "name": "oreville/sss/bun",
+        "pitch": 0.971
+      },
+      {
+        "name": "oreville/sss/bun",
+        "pitch": 1.029
+      },
+      {
+        "name": "oreville/sss/bun",
+        "pitch": 1.086
+      },
+      {
+        "name": "oreville/sss/bun",
+        "pitch": 1.143
+      },
+      {
+        "name": "oreville/sss/bun",
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/buo",
+        "pitch": 0.8
+      },
+      {
+        "name": "oreville/sss/buo",
+        "pitch": 0.857
+      },
+      {
+        "name": "oreville/sss/buo",
+        "pitch": 0.914
+      },
+      {
+        "name": "oreville/sss/buo",
+        "pitch": 0.971
+      },
+      {
+        "name": "oreville/sss/buo",
+        "pitch": 1.029
+      },
+      {
+        "name": "oreville/sss/buo",
+        "pitch": 1.086
+      },
+      {
+        "name": "oreville/sss/buo",
+        "pitch": 1.143
+      },
+      {
+        "name": "oreville/sss/buo",
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bup",
+        "pitch": 0.8
+      },
+      {
+        "name": "oreville/sss/bup",
+        "pitch": 0.857
+      },
+      {
+        "name": "oreville/sss/bup",
+        "pitch": 0.914
+      },
+      {
+        "name": "oreville/sss/bup",
+        "pitch": 0.971
+      },
+      {
+        "name": "oreville/sss/bup",
+        "pitch": 1.029
+      },
+      {
+        "name": "oreville/sss/bup",
+        "pitch": 1.086
+      },
+      {
+        "name": "oreville/sss/bup",
+        "pitch": 1.143
+      },
+      {
+        "name": "oreville/sss/bup",
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/buq",
+        "pitch": 0.8
+      },
+      {
+        "name": "oreville/sss/buq",
+        "pitch": 0.857
+      },
+      {
+        "name": "oreville/sss/buq",
+        "pitch": 0.914
+      },
+      {
+        "name": "oreville/sss/buq",
+        "pitch": 0.971
+      },
+      {
+        "name": "oreville/sss/buq",
+        "pitch": 1.029
+      },
+      {
+        "name": "oreville/sss/buq",
+        "pitch": 1.086
+      },
+      {
+        "name": "oreville/sss/buq",
+        "pitch": 1.143
+      },
+      {
+        "name": "oreville/sss/buq",
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.entity.tnt.primed"
+  },
+  "entity.player.levelup": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bua",
+      "oreville/sss/bub"
+    ],
+    "subtitle": "subtitles.entity.player.levelup"
+  },
+  "entity.experience_orb.pickup": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/buc"
+    ],
+    "subtitle": "subtitles.entity.experience_orb.pickup"
+  },
+  "block.brewing_stand.brew": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bhh",
+      "oreville/sss/bhi",
+      "oreville/sss/bhj"
+    ],
+    "subtitle": "subtitles.block.brewing_stand.brew"
+  },
+  "block.smithing_table.use": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bem"
+    ],
+    "subtitle": "subtitles.block.smithing_table.use"
+  },
+  "ui.cartography_table.take_result": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/ms"
+    ],
+    "subtitle": "subtitles.ui.cartography_table.take_result"
+  },
+  "ui.loom.take_result": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bba"
+    ],
+    "subtitle": "subtitles.ui.loom.take_result"
+  },
+  "item.armor.equip_chain": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/iu",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/iv",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/iw",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.item.armor.equip_chain"
+  },
+  "item.armor.equip_copper": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/jb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/jc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/jd",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.item.armor.equip_copper"
+  },
+  "item.armor.equip_diamond": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/jl",
+        "volume": 0.4,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/jm",
+        "volume": 0.4,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/jn",
+        "volume": 0.4,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.armor.equip_diamond"
+  },
+  "item.armor.equip_gold": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/js",
+        "volume": 0.4,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/jt",
+        "volume": 0.4,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/ju",
+        "volume": 0.4,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.armor.equip_gold"
+  },
+  "item.armor.equip_iron": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/jz",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/ka",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/kb",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.item.armor.equip_iron"
+  },
+  "item.armor.equip_leather": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/kg",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/kh",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/ki",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.item.armor.equip_leather"
+  },
+  "item.armor.equip_netherite": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/lh",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/li",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/lj",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.item.armor.equip_netherite"
+  },
+  "entity.sheep.shear": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bom",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bom",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bom",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bom",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bom",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bom",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bom",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bom",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bon",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bon",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bon",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bon",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bon",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bon",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bon",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bon",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/boo",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/boo",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/boo",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/boo",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/boo",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/boo",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/boo",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/boo",
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.shears.shear"
+  },
+  "item.spyglass.use": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bto"
+    ],
+    "subtitle": "subtitles.item.spyglass.use"
+  },
+  "item.spyglass.stop_using": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/btn"
+    ],
+    "subtitle": "subtitles.item.spyglass.stop_using"
+  },
+  "item.flintandsteel.use": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bit",
+      "oreville/sss/biu",
+      "oreville/sss/biv"
+    ],
+    "subtitle": "subtitles.item.flintandsteel.use"
+  },
+  "block.fire.ambient": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhp",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bhq",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bhr",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bhs",
+        "volume": 0.45,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.fire.ambient"
+  },
+  "block.fire.extinguish": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bht",
+      "oreville/sss/bhu",
+      "oreville/sss/bhv"
+    ],
+    "subtitle": "subtitles.block.fire.extinguish"
+  },
+  "block.lava.extinguish": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bht",
+      "oreville/sss/bhu",
+      "oreville/sss/bhv"
+    ],
+    "subtitle": "subtitles.block.fire.extinguish"
+  },
+  "block.water.ambient": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bur",
+        "volume": 0.875
+      },
+      {
+        "name": "oreville/sss/bus",
+        "volume": 0.875
+      },
+      {
+        "name": "oreville/sss/but",
+        "volume": 0.875
+      }
+    ],
+    "subtitle": "subtitles.block.water.ambient"
+  },
+  "ambient.underwater.enter": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/buu",
+      "oreville/sss/buv",
+      "oreville/sss/buw"
+    ],
+    "subtitle": "subtitles.entity.generic.splash"
+  },
+  "ambient.underwater.exit": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bux",
+      "oreville/sss/buy",
+      "oreville/sss/buz"
+    ],
+    "subtitle": "subtitles.entity.generic.splash"
+  },
+  "block.blastfurnace.fire_crackle": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhw",
+        "volume": 3.0,
+        "pitch": 0.7
+      },
+      {
+        "name": "oreville/sss/bhx",
+        "volume": 3.0,
+        "pitch": 0.7
+      },
+      {
+        "name": "oreville/sss/bhy",
+        "volume": 3.0,
+        "pitch": 0.7
+      },
+      {
+        "name": "oreville/sss/bhz",
+        "volume": 3.0,
+        "pitch": 0.7
+      },
+      {
+        "name": "oreville/sss/bia",
+        "volume": 3.0,
+        "pitch": 0.7
+      },
+      {
+        "name": "oreville/sss/bib",
+        "volume": 3.0,
+        "pitch": 0.7
+      }
+    ],
+    "subtitle": "subtitles.block.furnace.fire_crackle"
+  },
+  "block.furnace.fire_crackle": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhw",
+        "volume": 3.0,
+        "pitch": 1.15
+      },
+      {
+        "name": "oreville/sss/bhx",
+        "volume": 3.0,
+        "pitch": 1.15
+      },
+      {
+        "name": "oreville/sss/bhy",
+        "volume": 3.0,
+        "pitch": 1.15
+      },
+      {
+        "name": "oreville/sss/bhz",
+        "volume": 3.0,
+        "pitch": 1.15
+      },
+      {
+        "name": "oreville/sss/bia",
+        "volume": 3.0,
+        "pitch": 1.15
+      },
+      {
+        "name": "oreville/sss/bib",
+        "volume": 3.0,
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.furnace.fire_crackle"
+  },
+  "block.campfire.crackle": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bic",
+        "pitch": 0.95
+      },
+      {
+        "name": "oreville/sss/bid",
+        "pitch": 0.95
+      },
+      {
+        "name": "oreville/sss/bie",
+        "pitch": 0.95
+      },
+      {
+        "name": "oreville/sss/bif",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.block.campfire.crackle"
+  },
+  "entity.item.pickup": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/btg",
+        "volume": 0.3,
+        "pitch": 1.3
+      },
+      {
+        "name": "oreville/sss/bth",
+        "volume": 0.3,
+        "pitch": 1.3
+      },
+      {
+        "name": "oreville/sss/bti",
+        "volume": 0.3,
+        "pitch": 1.3
+      },
+      {
+        "name": "oreville/sss/btj",
+        "volume": 0.3,
+        "pitch": 1.3
+      }
+    ],
+    "subtitle": "subtitles.entity.item.pickup"
+  },
+  "block.lava.ambient": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/big",
+        "volume": 0.9,
+        "pitch": 0.725
+      },
+      {
+        "name": "oreville/sss/bih",
+        "volume": 0.9,
+        "pitch": 0.725
+      }
+    ],
+    "subtitle": "subtitles.block.lava.ambient"
+  },
+  "block.lava.pop": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bii",
+        "volume": 0.5,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bij",
+        "volume": 0.5,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bik",
+        "volume": 0.5,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.block.lava.ambient"
+  },
+  "entity.arrow.shoot": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bnn",
+        "pitch": 1.04
+      },
+      {
+        "name": "oreville/sss/bno",
+        "pitch": 1.04
+      },
+      {
+        "name": "oreville/sss/bnp",
+        "pitch": 1.04
+      }
+    ],
+    "subtitle": "subtitles.entity.arrow.shoot"
+  },
+  "item.copper_spear.attack_miss": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bpi",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpi",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpi",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpi",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpi",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpi",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpi",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpi",
+        "volume": 0.45,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bpj",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpj",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpj",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpj",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpj",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpj",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpj",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpj",
+        "volume": 0.45,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bpk",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpk",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpk",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpk",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpk",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpk",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpk",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpk",
+        "volume": 0.45,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.attack"
+  },
+  "item.copper_spear.attack_hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bpl",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpl",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpl",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpl",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpl",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpl",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpl",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpl",
+        "volume": 0.9,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bpm",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpm",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpm",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpm",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpm",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpm",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpm",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpm",
+        "volume": 0.9,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bpn",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpn",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpn",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpn",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpn",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpn",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpn",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpn",
+        "volume": 0.9,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.hit"
+  },
+  "item.copper_spear.use": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bpo"
+    ],
+    "subtitle": "subtitles.item.spear.use"
+  },
+  "item.iron_spear.attack_miss": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bqd",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqd",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqd",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqd",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqd",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqd",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqd",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqd",
+        "volume": 0.45,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bqe",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqe",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqe",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqe",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqe",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqe",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqe",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqe",
+        "volume": 0.45,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bqf",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqf",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqf",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqf",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqf",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqf",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqf",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqf",
+        "volume": 0.45,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.attack"
+  },
+  "item.iron_spear.attack_hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bqg",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqg",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqg",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqg",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqg",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqg",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqg",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqg",
+        "volume": 0.9,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bqh",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqh",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqh",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqh",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqh",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqh",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqh",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqh",
+        "volume": 0.9,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bqi",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqi",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqi",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqi",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqi",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqi",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqi",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqi",
+        "volume": 0.9,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.hit"
+  },
+  "item.iron_spear.use": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bqj"
+    ],
+    "subtitle": "subtitles.item.spear.use"
+  },
+  "item.golden_spear.attack_miss": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bpw",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpw",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpw",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpw",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpw",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpw",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpw",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpw",
+        "volume": 0.45,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bpx",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpx",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpx",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpx",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpx",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpx",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpx",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpx",
+        "volume": 0.45,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bpy",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpy",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpy",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpy",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpy",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpy",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpy",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpy",
+        "volume": 0.45,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.attack"
+  },
+  "item.golden_spear.attack_hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bpz",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpz",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpz",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpz",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpz",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpz",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpz",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpz",
+        "volume": 0.9,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bqa",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqa",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqa",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqa",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqa",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqa",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqa",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqa",
+        "volume": 0.9,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bqb",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqb",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqb",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqb",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqb",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqb",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqb",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqb",
+        "volume": 0.9,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.hit"
+  },
+  "item.golden_spear.use": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bqc"
+    ],
+    "subtitle": "subtitles.item.spear.use"
+  },
+  "item.diamond_spear.attack_miss": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bpp",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpp",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpp",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpp",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpp",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpp",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpp",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpp",
+        "volume": 0.45,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bpq",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpq",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpq",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpq",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpq",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpq",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpq",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpq",
+        "volume": 0.45,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bpr",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpr",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpr",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpr",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpr",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpr",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpr",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpr",
+        "volume": 0.45,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.attack"
+  },
+  "item.diamond_spear.attack_hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bps",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bps",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bps",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bps",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bps",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bps",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bps",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bps",
+        "volume": 0.9,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bpt",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpt",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpt",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpt",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpt",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpt",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpt",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpt",
+        "volume": 0.9,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bpu",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bpu",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bpu",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bpu",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bpu",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bpu",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bpu",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bpu",
+        "volume": 0.9,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.hit"
+  },
+  "item.diamond_spear.use": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/bpv"
+    ],
+    "subtitle": "subtitles.item.spear.use"
+  },
+  "item.netherite_spear.attack_miss": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bqk",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqk",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqk",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqk",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqk",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqk",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqk",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqk",
+        "volume": 0.45,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bql",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bql",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bql",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bql",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bql",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bql",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bql",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bql",
+        "volume": 0.45,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bqm",
+        "volume": 0.45,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqm",
+        "volume": 0.45,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqm",
+        "volume": 0.45,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqm",
+        "volume": 0.45,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqm",
+        "volume": 0.45,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqm",
+        "volume": 0.45,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqm",
+        "volume": 0.45,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqm",
+        "volume": 0.45,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.attack"
+  },
+  "item.netherite_spear.attack_hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bqn",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqn",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqn",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqn",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqn",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqn",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqn",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqn",
+        "volume": 0.9,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bqo",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqo",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqo",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqo",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqo",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqo",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqo",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqo",
+        "volume": 0.9,
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/bqp",
+        "volume": 0.9,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqp",
+        "volume": 0.9,
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqp",
+        "volume": 0.9,
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqp",
+        "volume": 0.9,
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqp",
+        "volume": 0.9,
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqp",
+        "volume": 0.9,
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqp",
+        "volume": 0.9,
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqp",
+        "volume": 0.9,
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.hit"
+  },
+  "item.netherite_spear.use": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bqq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bqq",
+        "pitch": 0.929
+      },
+      {
+        "name": "oreville/sss/bqq",
+        "pitch": 0.957
+      },
+      {
+        "name": "oreville/sss/bqq",
+        "pitch": 0.986
+      },
+      {
+        "name": "oreville/sss/bqq",
+        "pitch": 1.014
+      },
+      {
+        "name": "oreville/sss/bqq",
+        "pitch": 1.043
+      },
+      {
+        "name": "oreville/sss/bqq",
+        "pitch": 1.071
+      },
+      {
+        "name": "oreville/sss/bqq",
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.item.spear.use"
+  },
+  "entity.lightning_bolt.impact": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bvj",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bvk",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bvl",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bvm",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.entity.generic.explode"
+  },
+  "entity.lightning_bolt.thunder": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bvn",
+        "volume": 0.5,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bvo",
+        "volume": 0.5,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bvp",
+        "volume": 0.5,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bvq",
+        "volume": 0.5,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.entity.lightning_bolt.thunder"
+  },
+  "entity.enderman.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bd",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/be",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bf",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bg",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bh",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bi",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.evoker.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bn",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bo",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bp",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bq",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/br",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bs",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.pillager.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bt",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bu",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bv",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bw",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/bx",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/by",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.vindicator.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bz",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ca",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/cb",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/cc",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/cd",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ce",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.witch.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/cn",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/co",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/cp",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/cq",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/cr",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/cs",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.zombified_piglin.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/db",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dc",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dd",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/de",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/df",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dg",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.cat.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/dh",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/di",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dj",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dk",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dl",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dm",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.ocelot.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/dh",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/di",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dj",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dk",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dl",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/dm",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.chicken.death": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/dq",
+      "oreville/sss/dr"
+    ],
+    "subtitle": "subtitles.entity.chicken.hurt"
+  },
+  "entity.cow.death": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/ee",
+      "oreville/sss/ef"
+    ],
+    "subtitle": "subtitles.entity.cow.death"
+  },
+  "entity.fox.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/em",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/en",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/eo",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ep",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/eq",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/er",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.pig.hurt": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/gr",
+      "oreville/sss/gs",
+      "oreville/sss/gt"
+    ],
+    "subtitle": "subtitles.entity.pig.ambient"
+  },
+  "entity.pig.saddle": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/gu",
+      "oreville/sss/gv"
+    ],
+    "subtitle": "subtitles.entity.pig.saddle"
+  },
+  "entity.rabbit.jump": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/gy",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/gz",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ha",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/hb",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/hc",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/hd",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.sheep.death": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/hk",
+      "oreville/sss/hl"
+    ],
+    "subtitle": "subtitles.entity.sheep.ambient"
+  },
+  "entity.sheep.eat": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/hm",
+      "oreville/sss/hn",
+      "oreville/sss/ho"
+    ],
+    "subtitle": "subtitles.entity.generic.eat"
+  },
+  "entity.sheep.hurt": {
+    "replace": true,
+    "sounds": [
+      "oreville/sss/hp",
+      "oreville/sss/hq",
+      "oreville/sss/hr"
+    ],
+    "subtitle": "subtitles.entity.sheep.ambient"
+  },
+  "entity.villager.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/hy",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/hz",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ia",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ib",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ic",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/id",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "entity.wandering_trader.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/ie",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/if",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ig",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ih",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ii",
+        "volume": 0.5,
+        "pitch": 0.96
+      },
+      {
+        "name": "oreville/sss/ij",
+        "volume": 0.5,
+        "pitch": 0.96
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.stone.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bfr",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfs",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bft",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfu",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.stone.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bfv",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfw",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfx",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfy",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfz",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.stone.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgg",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bgh",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bgi",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bgj",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bgk",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.stone.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bga",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bge",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.stone.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bga",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bge",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.calcite.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bfr",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfs",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bft",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfu",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.calcite.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bfv",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfw",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfx",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfy",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfz",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.calcite.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgg",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bgh",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bgi",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bgj",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bgk",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.calcite.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bga",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bge",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.calcite.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bga",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bge",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.stone_button.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bfj",
+        "pitch": 1.25
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.stone_button.click_off": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bfi",
+        "pitch": 0.875
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.stone_pressure_plate.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bfn",
+        "pitch": 1.08
+      },
+      {
+        "name": "oreville/sss/bfo",
+        "pitch": 1.08
+      },
+      {
+        "name": "oreville/sss/bfp",
+        "pitch": 1.08
+      },
+      {
+        "name": "oreville/sss/bfq",
+        "pitch": 1.08
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.stone_pressure_plate.click_off": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bfl",
+        "pitch": 1.35
+      },
+      {
+        "name": "oreville/sss/bfm",
+        "pitch": 1.35
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.wood.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/a",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/b",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/c",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/d",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.wood.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/e",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/f",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/g",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/h",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.wood.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/i",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/j",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/k",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/l",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/m",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.wood.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.wood.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.wooden_door.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgu",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.block.door.toggle"
+  },
+  "block.wooden_door.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgt",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.block.door.toggle"
+  },
+  "block.wooden_trapdoor.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bha",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.block.trapdoor.open"
+  },
+  "block.wooden_trapdoor.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgz",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.block.trapdoor.close"
+  },
+  "block.fence_gate.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgw",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.block.fence_gate.toggle"
+  },
+  "block.fence_gate.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgv",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.block.fence_gate.toggle"
+  },
+  "block.bamboo_wood.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/a",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/b",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/c",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/d",
+        "pitch": 1.075
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.bamboo_wood.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/e",
+        "volume": 0.37,
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/f",
+        "volume": 0.37,
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/g",
+        "volume": 0.37,
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/h",
+        "volume": 0.37,
+        "pitch": 1.075
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.bamboo_wood.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/i",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/j",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/k",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/l",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/m",
+        "pitch": 1.075
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.bamboo_wood.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.22,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.22,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.22,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.22,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.22,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.22,
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.bamboo_wood.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.4,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.4,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.4,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.4,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.4,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.4,
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.bamboo_wood_door.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgu",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.door.toggle"
+  },
+  "block.bamboo_wood_door.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgt",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.door.toggle"
+  },
+  "block.bamboo_wood_trapdoor.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bha",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.trapdoor.open"
+  },
+  "block.bamboo_wood_trapdoor.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgz",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.trapdoor.close"
+  },
+  "block.bamboo_wood_fence_gate.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgw",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.fence_gate.toggle"
+  },
+  "block.bamboo_wood_fence_gate.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgv",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.fence_gate.toggle"
+  },
+  "block.cherry_wood.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/a",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/b",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/c",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/d",
+        "pitch": 1.075
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.cherry_wood.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/e",
+        "volume": 0.37,
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/f",
+        "volume": 0.37,
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/g",
+        "volume": 0.37,
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/h",
+        "volume": 0.37,
+        "pitch": 1.075
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.cherry_wood.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/i",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/j",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/k",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/l",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/m",
+        "pitch": 1.075
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.cherry_wood.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.22,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.22,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.22,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.22,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.22,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.22,
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.cherry_wood.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.4,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.4,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.4,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.4,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.4,
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.4,
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.cherry_wood_door.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgu",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.door.toggle"
+  },
+  "block.cherry_wood_door.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgt",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.door.toggle"
+  },
+  "block.cherry_wood_trapdoor.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bha",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.trapdoor.open"
+  },
+  "block.cherry_wood_trapdoor.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgz",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.trapdoor.close"
+  },
+  "block.cherry_wood_fence_gate.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgw",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.fence_gate.toggle"
+  },
+  "block.cherry_wood_fence_gate.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgv",
+        "pitch": 1.15
+      }
+    ],
+    "subtitle": "subtitles.block.fence_gate.toggle"
+  },
+  "block.nether_wood.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/a",
+        "pitch": 0.675
+      },
+      {
+        "name": "oreville/sss/b",
+        "pitch": 0.675
+      },
+      {
+        "name": "oreville/sss/c",
+        "pitch": 0.675
+      },
+      {
+        "name": "oreville/sss/d",
+        "pitch": 0.675
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.nether_wood.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/e",
+        "volume": 0.37,
+        "pitch": 0.675
+      },
+      {
+        "name": "oreville/sss/f",
+        "volume": 0.37,
+        "pitch": 0.675
+      },
+      {
+        "name": "oreville/sss/g",
+        "volume": 0.37,
+        "pitch": 0.675
+      },
+      {
+        "name": "oreville/sss/h",
+        "volume": 0.37,
+        "pitch": 0.675
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.nether_wood.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/i",
+        "pitch": 0.675
+      },
+      {
+        "name": "oreville/sss/j",
+        "pitch": 0.675
+      },
+      {
+        "name": "oreville/sss/k",
+        "pitch": 0.675
+      },
+      {
+        "name": "oreville/sss/l",
+        "pitch": 0.675
+      },
+      {
+        "name": "oreville/sss/m",
+        "pitch": 0.675
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.nether_wood.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.22,
+        "pitch": 0.75
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.22,
+        "pitch": 0.75
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.22,
+        "pitch": 0.75
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.22,
+        "pitch": 0.75
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.22,
+        "pitch": 0.75
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.22,
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_wood.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.4,
+        "pitch": 0.75
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.4,
+        "pitch": 0.75
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.4,
+        "pitch": 0.75
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.4,
+        "pitch": 0.75
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.4,
+        "pitch": 0.75
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.4,
+        "pitch": 0.75
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_wood_door.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgu",
+        "pitch": 0.725
+      }
+    ],
+    "subtitle": "subtitles.block.door.toggle"
+  },
+  "block.nether_wood_door.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgt",
+        "pitch": 0.725
+      }
+    ],
+    "subtitle": "subtitles.block.door.toggle"
+  },
+  "block.nether_wood_trapdoor.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bha",
+        "pitch": 0.725
+      }
+    ],
+    "subtitle": "subtitles.block.trapdoor.open"
+  },
+  "block.nether_wood_trapdoor.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgz",
+        "pitch": 0.725
+      }
+    ],
+    "subtitle": "subtitles.block.trapdoor.close"
+  },
+  "block.nether_wood_fence_gate.open": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgw",
+        "pitch": 0.725
+      }
+    ],
+    "subtitle": "subtitles.block.fence_gate.toggle"
+  },
+  "block.nether_wood_fence_gate.close": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgv",
+        "pitch": 0.725
+      }
+    ],
+    "subtitle": "subtitles.block.fence_gate.toggle"
+  },
+  "block.wooden_button.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgs",
+        "pitch": 1.35
+      }
+    ],
+    "subtitle": "subtitles.block.button.click"
+  },
+  "block.wooden_button.click_off": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgr",
+        "pitch": 1.25
+      }
+    ],
+    "subtitle": "subtitles.block.button.click"
+  },
+  "block.bamboo_wood_button.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgs",
+        "pitch": 1.65
+      }
+    ],
+    "subtitle": "subtitles.block.button.click"
+  },
+  "block.bamboo_wood_button.click_off": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgr",
+        "pitch": 1.55
+      }
+    ],
+    "subtitle": "subtitles.block.button.click"
+  },
+  "block.cherry_wood_button.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgs",
+        "pitch": 1.65
+      }
+    ],
+    "subtitle": "subtitles.block.button.click"
+  },
+  "block.cherry_wood_button.click_off": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgr",
+        "pitch": 1.55
+      }
+    ],
+    "subtitle": "subtitles.block.button.click"
+  },
+  "block.nether_wood_button.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgs",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.block.button.click"
+  },
+  "block.nether_wood_button.click_off": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgr",
+        "pitch": 0.85
+      }
+    ],
+    "subtitle": "subtitles.block.button.click"
+  },
+  "block.wooden_pressure_plate.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgx",
+        "pitch": 1.35
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.wooden_pressure_plate.click_off": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgy",
+        "pitch": 1.215
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.bamboo_wood_pressure_plate.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgx",
+        "pitch": 1.65
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.bamboo_wood_pressure_plate.click_off": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgy",
+        "pitch": 1.485
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.cherry_wood_pressure_plate.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgx",
+        "pitch": 1.65
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.cherry_wood_pressure_plate.click_off": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgy",
+        "pitch": 1.485
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.nether_wood_pressure_plate.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgx",
+        "pitch": 0.95
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.nether_wood_pressure_plate.click_off": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bgy",
+        "pitch": 0.855
+      }
+    ],
+    "subtitle": "subtitles.block.pressure_plate.click"
+  },
+  "block.lever.click": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/btp",
+        "pitch": 1.05
+      }
+    ],
+    "subtitle": "subtitles.block.lever.click"
+  },
+  "block.glass.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/ut",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/uu",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/uv",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/uw",
+        "pitch": 1.1
+      },
+      {
+        "name": "oreville/sss/ux",
+        "pitch": 1.1
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.glass.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/uy",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/uz",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/va",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/vb",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/vc",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.glass.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/vd",
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/ve",
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/vf",
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/vg",
+        "pitch": 1.2
+      },
+      {
+        "name": "oreville/sss/vh",
+        "pitch": 1.2
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.glass.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/vi",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/vj",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/vk",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/vl",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/vm",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/vn",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.glass.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/vi",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/vj",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/vk",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/vl",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/vm",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/vn",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.ladder.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/a",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/b",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/c",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/d",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.ladder.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/i",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/j",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/k",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/l",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/m",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.scaffolding.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/a",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/b",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/c",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/d",
+        "pitch": 1.075
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.scaffolding.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/i",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/j",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/k",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/l",
+        "pitch": 1.075
+      },
+      {
+        "name": "oreville/sss/m",
+        "pitch": 1.075
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.chiseled_bookshelf.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/a",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/b",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/c",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/d",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.chiseled_bookshelf.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/e",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/f",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/g",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/h",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.chiseled_bookshelf.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/i",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/j",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/k",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/l",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/m",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.chiseled_bookshelf.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.chiseled_bookshelf.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.shelf.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/a",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/b",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/c",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/d",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.shelf.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/e",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/f",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/g",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/h",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.shelf.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/i",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/j",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/k",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/l",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/m",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.shelf.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.shelf.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bhb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhe",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhf",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bhg",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.metal.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/yt",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/yu",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/yv",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/yw",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.metal.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/yx",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/yy",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/yz",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/za",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.metal.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/zb",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/zc",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/zd",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ze",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.metal.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bga",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bge",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.metal.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bga",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bge",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.copper.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/nr",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ns",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/nt",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/nu",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.copper.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/nv",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/nw",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/nx",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ny",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.copper.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/nz",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/oa",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ob",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/oc",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.copper.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bga",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bge",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.copper.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bga",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bge",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.grass.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/ws",
+        "volume": 0.7,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/wt",
+        "volume": 0.7,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/wu",
+        "volume": 0.7,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/wv",
+        "volume": 0.7,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ww",
+        "volume": 0.7,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.grass.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xc",
+        "volume": 0.3,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xd",
+        "volume": 0.3,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xe",
+        "volume": 0.3,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xf",
+        "volume": 0.3,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xg",
+        "volume": 0.3,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.grass.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/wx",
+        "volume": 0.8,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/wy",
+        "volume": 0.8,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/wz",
+        "volume": 0.8,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xa",
+        "volume": 0.8,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xb",
+        "volume": 0.8,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.grass.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/wm",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/wn",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/wo",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/wp",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/wq",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/wr",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.grass.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/wm",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/wn",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/wo",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/wp",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/wq",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/wr",
+        "volume": 0.6
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nylium.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/ws",
+        "volume": 0.7,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/wt",
+        "volume": 0.7,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/wu",
+        "volume": 0.7,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/wv",
+        "volume": 0.7,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ww",
+        "volume": 0.7,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.nylium.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xc",
+        "volume": 0.3,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xd",
+        "volume": 0.3,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xe",
+        "volume": 0.3,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xf",
+        "volume": 0.3,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xg",
+        "volume": 0.3,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.nylium.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/wx",
+        "volume": 0.8,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/wy",
+        "volume": 0.8,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/wz",
+        "volume": 0.8,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xa",
+        "volume": 0.8,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xb",
+        "volume": 0.8,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.nylium.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/wm",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/wn",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/wo",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/wp",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/wq",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/wr",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nylium.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/wm",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/wn",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/wo",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/wp",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/wq",
+        "volume": 0.6
+      },
+      {
+        "name": "oreville/sss/wr",
+        "volume": 0.6
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.basalt.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/mc",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/md",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/me",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mf",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mg",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.basalt.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/mm",
+        "volume": 0.23,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mn",
+        "volume": 0.23,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mo",
+        "volume": 0.23,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mp",
+        "volume": 0.23,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mq",
+        "volume": 0.23,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.basalt.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/mh",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mi",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mj",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/mk",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ml",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.basalt.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/lw",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/lx",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/ly",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/lz",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/ma",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/mb",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.basalt.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/lw",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/lx",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/ly",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/lz",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/ma",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/mb",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.wool.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/s",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/t",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/u",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/v",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/w",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.wool.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/nb",
+        "volume": 0.35,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/nc",
+        "volume": 0.35,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/nd",
+        "volume": 0.35,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ne",
+        "volume": 0.35,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/nf",
+        "volume": 0.35,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.wool.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/n",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/o",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/p",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/q",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/r",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.wool.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/mv",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/mw",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/mx",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/my",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/mz",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/na",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.wool.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/mv",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/mw",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/mx",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/my",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/mz",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/na",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.gravel.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xn",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xo",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xr",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.gravel.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xs",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xt",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xu",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xv",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xw",
+        "volume": 0.17,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.gravel.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xx",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xy",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xz",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ya",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/yb",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.gravel.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xh",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xi",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xj",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xk",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xl",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xm",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.gravel.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xh",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xi",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xj",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xk",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xl",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xm",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.rooted_dirt.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xn",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xo",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xr",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.rooted_dirt.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xs",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xt",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xu",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xv",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xw",
+        "volume": 0.17,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.rooted_dirt.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xx",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xy",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xz",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ya",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/yb",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.rooted_dirt.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xh",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xi",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xj",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xk",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xl",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xm",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.rooted_dirt.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xh",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xi",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xj",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xk",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xl",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xm",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.mud_bricks.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xn",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xo",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xr",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.mud_bricks.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xs",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xt",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xu",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xv",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xw",
+        "volume": 0.17,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.mud_bricks.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xx",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xy",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xz",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ya",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/yb",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.mud_bricks.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xh",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xi",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xj",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xk",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xl",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xm",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.mud_bricks.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xh",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xi",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xj",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xk",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xl",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xm",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.packed_mud.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xn",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xo",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xr",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.packed_mud.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xs",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xt",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xu",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xv",
+        "volume": 0.17,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xw",
+        "volume": 0.17,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.packed_mud.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xx",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xy",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/xz",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ya",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/yb",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.packed_mud.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xh",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xi",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xj",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xk",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xl",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/xm",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.packed_mud.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/xh",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xi",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xj",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xk",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xl",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/xm",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.netherrack.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbt",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbu",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbv",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbw",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbx",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.netherrack.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bcd",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bce",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcf",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcg",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bch",
+        "volume": 0.22,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.netherrack.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bby",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbz",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bca",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcb",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcc",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.netherrack.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbn",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbo",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbp",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbq",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbr",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbs",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.netherrack.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbn",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbo",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbp",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbq",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbr",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbs",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_ore.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbt",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbu",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbv",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbw",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbx",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.nether_ore.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bcd",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bce",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcf",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcg",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bch",
+        "volume": 0.22,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.nether_ore.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bby",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbz",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bca",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcb",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcc",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.nether_ore.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbn",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbo",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbp",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbq",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbr",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbs",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_ore.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbn",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbo",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbp",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbq",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbr",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbs",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_wart.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbt",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbu",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbv",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbw",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbx",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.nether_wart.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bcd",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bce",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcf",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcg",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bch",
+        "volume": 0.22,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.nether_wart.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bby",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbz",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bca",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcb",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcc",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.nether_wart.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbn",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbo",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbp",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbq",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbr",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbs",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_wart.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbn",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbo",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbp",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbq",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbr",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbs",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.wart_block.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbt",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbu",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbv",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbw",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbx",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.wart_block.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bcd",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bce",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcf",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcg",
+        "volume": 0.22,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bch",
+        "volume": 0.22,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.wart_block.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bby",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbz",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bca",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcb",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bcc",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.wart_block.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbn",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbo",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbp",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbq",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbr",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbs",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.wart_block.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbn",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbo",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbp",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbq",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbr",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbs",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.sand.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bdx",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bdy",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bdz",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bea",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/beb",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.sand.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/beh",
+        "volume": 0.23,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bei",
+        "volume": 0.23,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bej",
+        "volume": 0.23,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bek",
+        "volume": 0.23,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bel",
+        "volume": 0.23,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.sand.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bec",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bed",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bee",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bef",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/beg",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.sand.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bdr",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bds",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bdt",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bdu",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bdv",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bdw",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.sand.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bdr",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bds",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bdt",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bdu",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bdv",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bdw",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.soul_sand.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bet",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/beu",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bev",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bew",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bex",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.soul_sand.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bfd",
+        "volume": 0.21,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfe",
+        "volume": 0.21,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bff",
+        "volume": 0.21,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfg",
+        "volume": 0.21,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfh",
+        "volume": 0.21,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.soul_sand.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bey",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bez",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfa",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfb",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfc",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.soul_sand.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/ben",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/beo",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bep",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/beq",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/ber",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bes",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.soul_sand.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/ben",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/beo",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bep",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/beq",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/ber",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bes",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.soul_soil.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bet",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/beu",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bev",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bew",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bex",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.soul_soil.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bfd",
+        "volume": 0.21,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfe",
+        "volume": 0.21,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bff",
+        "volume": 0.21,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfg",
+        "volume": 0.21,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfh",
+        "volume": 0.21,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.soul_soil.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bey",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bez",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfa",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfb",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bfc",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.soul_soil.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/ben",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/beo",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bep",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/beq",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/ber",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bes",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.soul_soil.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/ben",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/beo",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bep",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/beq",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/ber",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bes",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.anvil.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/zl",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/zm",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/zn",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/zo",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.anvil.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/zp",
+        "volume": 0.35,
+        "pitch": 0.5
+      },
+      {
+        "name": "oreville/sss/zq",
+        "volume": 0.35,
+        "pitch": 0.5
+      },
+      {
+        "name": "oreville/sss/zr",
+        "volume": 0.35,
+        "pitch": 0.5
+      },
+      {
+        "name": "oreville/sss/zs",
+        "volume": 0.35,
+        "pitch": 0.5
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.anvil.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/lv",
+        "volume": 0.5,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.anvil.land"
+  },
+  "block.anvil.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bga",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bge",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bgf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.anvil.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bga",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bge",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bgf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.deepslate.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sg",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sh",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/si",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sj",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.deepslate.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sk",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sl",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sm",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sn",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/so",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.deepslate.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sr",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ss",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/st",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.deepslate.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.deepslate.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.deepslate_bricks.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sg",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sh",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/si",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sj",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.deepslate_bricks.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sk",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sl",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sm",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sn",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/so",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.deepslate_bricks.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sr",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ss",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/st",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.deepslate_bricks.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.deepslate_bricks.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.deepslate_tiles.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sg",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sh",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/si",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sj",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.deepslate_tiles.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sk",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sl",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sm",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sn",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/so",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.deepslate_tiles.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sr",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ss",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/st",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.deepslate_tiles.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.deepslate_tiles.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.polished_deepslate.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sg",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sh",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/si",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sj",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.polished_deepslate.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sk",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sl",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sm",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sn",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/so",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.polished_deepslate.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sr",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ss",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/st",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.polished_deepslate.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.polished_deepslate.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.dripstone_block.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sg",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sh",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/si",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sj",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.dripstone_block.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sk",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sl",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sm",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sn",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/so",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.dripstone_block.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sr",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ss",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/st",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.dripstone_block.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.dripstone_block.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.pointed_dripstone.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sg",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sh",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/si",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sj",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.pointed_dripstone.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sk",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sl",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sm",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sn",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/so",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.pointed_dripstone.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sr",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ss",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/st",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.pointed_dripstone.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.pointed_dripstone.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_bricks.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sg",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sh",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/si",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sj",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.nether_bricks.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sk",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sl",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sm",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sn",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/so",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.nether_bricks.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sp",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sq",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/sr",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/ss",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/st",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.nether_bricks.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_bricks.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/sa",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sb",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sc",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sd",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/se",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/sf",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_gold_ore.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbb",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbc",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbd",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbe",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.nether_gold_ore.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbf",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbg",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbh",
+        "volume": 0.37,
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbi",
+        "volume": 0.37,
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.nether_gold_ore.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbj",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbk",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbl",
+        "pitch": 0.9
+      },
+      {
+        "name": "oreville/sss/bbm",
+        "pitch": 0.9
+      }
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.nether_gold_ore.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbn",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbo",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbp",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbq",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbr",
+        "volume": 0.22
+      },
+      {
+        "name": "oreville/sss/bbs",
+        "volume": 0.22
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.nether_gold_ore.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "oreville/sss/bbn",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbo",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbp",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbq",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbr",
+        "volume": 0.4
+      },
+      {
+        "name": "oreville/sss/bbs",
+        "volume": 0.4
+      }
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  }
+}
